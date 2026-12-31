@@ -1,0 +1,5 @@
+starting table,mean_fun,std_over_seeds
+no prior,0.4465,0.0135
+federated,0.5330,0.0473
+federated_dp,0.5144,0.1144
+central,0.5426,0.0511
